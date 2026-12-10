@@ -1,4 +1,4 @@
-
+!(https://github.com/Mou887/Two-tier-Campus-LAN/blob/main/Untitled%20Diagram-Page-1.drawio.png)
 # 1. Project Overview
 
 This project models a segmented campus LAN with separate networks for Students, Faculty, Administration, and infrastructure Management. Multilayer distribution switches DSW1 and DSW2 provide Layer 3 interfaces and inter-VLAN routing. HSRP supplies a redundant virtual default gateway per VLAN, while DSW1 provides DHCP services for the three client VLANs. Access-switch uplinks carry the required VLANs and are configured as trusted paths for DHCP Snooping and Dynamic ARP Inspection (DAI).
